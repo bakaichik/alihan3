@@ -1,0 +1,31 @@
+/* Весь сайт: тёмный фон и светлый текст */
+.example {
+  background-color: #0a0a0a;
+  color: rgb(152, 155, 5);
+  font-size: 100px;
+}
+
+.games {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+.games div {
+  width: 200px;
+  height: 300px;
+}
+
+.games div img {
+  width: 50px;
+  height: 50px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding: 30px;
+  background-color: #100101;
+}
